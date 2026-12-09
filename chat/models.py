@@ -1,5 +1,5 @@
 from django.db import models
-
+#toolLog Class
 class ToolLog(models.Model):
     tool_name = models.CharField(max_length=255)
     input_args = models.TextField()
@@ -9,7 +9,7 @@ class ToolLog(models.Model):
     def __str__(self):
         return f"{self.tool_name} at {self.created_at}"
 
-
+#chat session class
 class ChatSession(models.Model):
     title = models.CharField(max_length=255, blank=True, default='')
     history = models.TextField(default='[]')
